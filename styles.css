@@ -1,0 +1,68 @@
+/* Estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: 'Comic';
+  src: url('./Assets/Fonts/anime_ace_bb/animeace2bb_tt/animeace2_reg.ttf')
+    format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+:root {
+  --color: rgb(34, 222, 222);
+  --margin: 2%;
+  --background-color: rgb(168, 163, 15);
+  --border-radius: 6px;
+}
+
+body {
+  font-family: 'Comic';
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #000000;
+  color: var(--color);
+  font-size: 10px;
+}
+
+body > * {
+  margin: var(--margin);
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background-color: var(--background-color);
+  color: black;
+  padding-left: 1%;
+  border-radius: var(--border-radius);
+  z-index: 10;
+}
+
+.sidebar {
+  margin: var(--margin);
+  padding: 2% 0;
+  width: 20%;
+  position: relative;
+  left: 85%;
+}
+
+.features {
+  position: relative;
+  padding-bottom: 40%;
+  text-align: center;
+}
+
+button {
+  border-radius: var(--border-radius);
+  background-color: var(--background-color);
+  padding: 0 2px;
+}
+footer {
+  position: sticky;
+  bottom: 3%;
+  text-align: center;
+}
